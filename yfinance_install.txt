@@ -1,0 +1,88 @@
+Collecting yfinance
+  Downloading yfinance-1.3.0-py2.py3-none-any.whl.metadata (6.1 kB)
+Collecting pandas>=1.3.0 (from yfinance)
+  Downloading pandas-3.0.2-cp314-cp314-win_amd64.whl.metadata (19 kB)
+Collecting numpy>=1.16.5 (from yfinance)
+  Downloading numpy-2.4.4-cp314-cp314-win_amd64.whl.metadata (6.6 kB)
+Requirement already satisfied: requests>=2.31 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from yfinance) (2.31.0)
+Collecting multitasking>=0.0.7 (from yfinance)
+  Downloading multitasking-0.0.13-py3-none-any.whl.metadata (16 kB)
+Collecting platformdirs>=2.0.0 (from yfinance)
+  Downloading platformdirs-4.9.6-py3-none-any.whl.metadata (4.7 kB)
+Requirement already satisfied: pytz>=2022.5 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from yfinance) (2025.2)
+Collecting frozendict>=2.3.4 (from yfinance)
+  Downloading frozendict-2.4.7-py3-none-any.whl.metadata (23 kB)
+Collecting peewee>=3.16.2 (from yfinance)
+  Downloading peewee-4.0.5-py3-none-any.whl.metadata (8.6 kB)
+Collecting beautifulsoup4>=4.11.1 (from yfinance)
+  Downloading beautifulsoup4-4.14.3-py3-none-any.whl.metadata (3.8 kB)
+Collecting curl_cffi>=0.15 (from yfinance)
+  Downloading curl_cffi-0.15.0-cp310-abi3-win_amd64.whl.metadata (18 kB)
+Collecting protobuf>=3.19.0 (from yfinance)
+  Downloading protobuf-7.34.1-cp310-abi3-win_amd64.whl.metadata (595 bytes)
+Collecting websockets>=13.0 (from yfinance)
+  Downloading websockets-16.0-cp314-cp314-win_amd64.whl.metadata (7.0 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4>=4.11.1->yfinance)
+  Downloading soupsieve-2.8.3-py3-none-any.whl.metadata (4.6 kB)
+Requirement already satisfied: typing-extensions>=4.0.0 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from beautifulsoup4>=4.11.1->yfinance) (4.15.0)
+Requirement already satisfied: cffi>=2.0.0 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from curl_cffi>=0.15->yfinance) (2.0.0)
+Requirement already satisfied: certifi>=2024.2.2 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from curl_cffi>=0.15->yfinance) (2025.11.12)
+Collecting rich (from curl_cffi>=0.15->yfinance)
+  Downloading rich-15.0.0-py3-none-any.whl.metadata (18 kB)
+Requirement already satisfied: pycparser in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from cffi>=2.0.0->curl_cffi>=0.15->yfinance) (2.23)
+Collecting python-dateutil>=2.8.2 (from pandas>=1.3.0->yfinance)
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting tzdata (from pandas>=1.3.0->yfinance)
+  Downloading tzdata-2026.2-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas>=1.3.0->yfinance)
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Requirement already satisfied: charset-normalizer<4,>=2 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from requests>=2.31->yfinance) (3.4.4)
+Requirement already satisfied: idna<4,>=2.5 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from requests>=2.31->yfinance) (3.11)
+Requirement already satisfied: urllib3<3,>=1.21.1 in C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages (from requests>=2.31->yfinance) (2.6.2)
+Collecting markdown-it-py>=2.2.0 (from rich->curl_cffi>=0.15->yfinance)
+  Downloading markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich->curl_cffi>=0.15->yfinance)
+  Downloading pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->curl_cffi>=0.15->yfinance)
+  Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Downloading yfinance-1.3.0-py2.py3-none-any.whl (133 kB)
+Downloading beautifulsoup4-4.14.3-py3-none-any.whl (107 kB)
+Downloading curl_cffi-0.15.0-cp310-abi3-win_amd64.whl (1.7 MB)
+   ---------------------------------------- 1.7/1.7 MB 30.1 kB/s  0:00:47
+Downloading frozendict-2.4.7-py3-none-any.whl (16 kB)
+Downloading multitasking-0.0.13-py3-none-any.whl (16 kB)
+Downloading numpy-2.4.4-cp314-cp314-win_amd64.whl (12.4 MB)
+   ---------------------------------------- 12.4/12.4 MB 48.1 kB/s  0:06:06
+Downloading pandas-3.0.2-cp314-cp314-win_amd64.whl (9.9 MB)
+   ---------------------------------------- 9.9/9.9 MB 140.6 kB/s  0:03:40
+Downloading peewee-4.0.5-py3-none-any.whl (144 kB)
+Downloading platformdirs-4.9.6-py3-none-any.whl (21 kB)
+Downloading protobuf-7.34.1-cp310-abi3-win_amd64.whl (437 kB)
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading soupsieve-2.8.3-py3-none-any.whl (37 kB)
+Downloading websockets-16.0-cp314-cp314-win_amd64.whl (178 kB)
+Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Downloading pygments-2.20.0-py3-none-any.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 226.0 kB/s  0:00:05
+Downloading markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Downloading tzdata-2026.2-py2.py3-none-any.whl (349 kB)
+Installing collected packages: peewee, multitasking, websockets, tzdata, soupsieve, six, pygments, protobuf, platformdirs, numpy, mdurl, frozendict, python-dateutil, markdown-it-py, beautifulsoup4, rich, pandas, curl_cffi, yfinance
+  WARNING: The script pwiz.exe is installed in 'C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script websockets.exe is installed in 'C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script pygmentize.exe is installed in 'C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The scripts f2py.exe and numpy-config.exe are installed in 'C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script markdown-it.exe is installed in 'C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script curl-cffi.exe is installed in 'C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+  WARNING: The script sample.exe is installed in 'C:\Users\abrar\AppData\Local\Python\pythoncore-3.14-64\Scripts' which is not on PATH.
+  Consider adding this directory to PATH or, if you prefer to suppress this warning, use --no-warn-script-location.
+
+Successfully installed beautifulsoup4-4.14.3 curl_cffi-0.15.0 frozendict-2.4.7 markdown-it-py-4.0.0 mdurl-0.1.2 multitasking-0.0.13 numpy-2.4.4 pandas-3.0.2 peewee-4.0.5 platformdirs-4.9.6 protobuf-7.34.1 pygments-2.20.0 python-dateutil-2.9.0.post0 rich-15.0.0 six-1.17.0 soupsieve-2.8.3 tzdata-2026.2 websockets-16.0 yfinance-1.3.0
+DONE 
